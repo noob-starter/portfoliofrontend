@@ -91,7 +91,7 @@ const Contact = () => {
                 key={index}
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
                 <Card
@@ -109,7 +109,7 @@ const Contact = () => {
             style={{ backgroundColor: themeColors.background.secondary }}
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
             <motion.h2 
@@ -117,7 +117,7 @@ const Contact = () => {
               style={{ color: themeColors.text.primary }}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               Connect on Social Media
@@ -130,7 +130,7 @@ const Contact = () => {
               style={{ color: themeColors.text.muted }}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false }}
+              viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
             >
               Follow me on social platforms to stay updated with my latest work and insights.
@@ -149,7 +149,7 @@ const Contact = () => {
                     className="flex justify-center"
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: false }}
+                    viewport={{ once: true }}
                     transition={{ duration: 0.5, delay: 0.4 + index * 0.1 }}
                   >
                     <Button
@@ -169,7 +169,7 @@ const Contact = () => {
             style={{ backgroundColor: colors.background.secondary }}
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: false, amount: 0.5 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.8 }}
           >
             <div className="text-center">
@@ -177,7 +177,7 @@ const Contact = () => {
                 className="mb-4 flex justify-center"
                 initial={{ opacity: 0, rotate: -180 }}
                 whileInView={{ opacity: 1, rotate: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
                 <img src={MapIcon} alt="Location Map" className="w-500 h-250" />
@@ -186,7 +186,7 @@ const Contact = () => {
                 className="text-8xl text-gray-black text-bold shine-text"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.4 }}
               >
                 {contactInfo.find(contact => contact.title === 'Location')?.subtitle || 'Based in India'}
@@ -195,7 +195,7 @@ const Contact = () => {
                 className="text-white text-bold text-2xl mt-2"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.5 }}
               >
                 * Available for remote work worldwide

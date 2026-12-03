@@ -102,7 +102,7 @@ const Project = () => {
             className="w-full"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.8 }}
           >
             <div className="flex flex-wrap gap-6 justify-center items-stretch">
@@ -111,7 +111,7 @@ const Project = () => {
                   key={index}
                   initial={{ opacity: 0, scale: 0.9 }}
                   whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: false }}
+                  viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                 >
                   <Card 
@@ -130,7 +130,7 @@ const Project = () => {
                 style={{ marginTop: '4rem' }}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.3 }}
               >
                 <Button
@@ -147,7 +147,7 @@ const Project = () => {
             className="w-full flex justify-center items-center"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.5 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.8 }}
           >
             <div className="p-12 text-center max-w-4xl mx-auto">
@@ -156,7 +156,7 @@ const Project = () => {
                 style={{ marginBottom: '48px', color: themeColors.text.primary }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
                 Have a Project in Mind?
@@ -166,7 +166,7 @@ const Project = () => {
                 style={{ marginBottom: '64px', color: themeColors.text.muted }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.4 }}
               >
                   Let's collaborate to bring your boldest ideas to life. We're energized by the opportunity to dive
@@ -177,7 +177,7 @@ const Project = () => {
               <motion.div
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.6 }}
               >
                 <Button 

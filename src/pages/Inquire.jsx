@@ -169,7 +169,7 @@ const Inquire = () => {
     <div className="min-h-screen" style={{ backgroundColor: themeColors.background.tertiary }}>
       {/* Hero Section */}
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden pt-20">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-pearl-50 to-green-50"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-pearl-50 to-green-50" style={isDarkMode ? { background: 'linear-gradient(135deg, #0a0a0a, #10201c 55%, #0b1a24)' } : undefined}></div>
 
         {/* Decorative circles */}
         <motion.div
@@ -193,7 +193,8 @@ const Inquire = () => {
 
         <div className="relative z-10 text-center px-6">
           <motion.h1
-            className="text-7xl md:text-8xl font-bold text-gray-800 mb-6 tracking-tight"
+            className="text-7xl md:text-8xl font-bold mb-6 tracking-tight"
+            style={{ color: themeColors.text.primary }}
             initial={{ opacity: 0, y: -50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
@@ -201,7 +202,8 @@ const Inquire = () => {
             LET'S CONNECT
           </motion.h1>
           <motion.p
-            className="text-2xl text-gray-700 max-w-2xl mx-auto leading-relaxed"
+            className="text-2xl max-w-2xl mx-auto leading-relaxed"
+            style={{ color: themeColors.text.secondary }}
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
@@ -222,7 +224,7 @@ const Inquire = () => {
             className="w-full flex justify-center"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.5 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.8, delay: 1.0 }}
           >
             <div className="text-center mb-16 px-6">
@@ -231,7 +233,7 @@ const Inquire = () => {
                 style={{ color: themeColors.text.primary }}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.1 }}
               >
                 Get in Touch
@@ -241,7 +243,7 @@ const Inquire = () => {
                 style={{ color: themeColors.text.secondary }}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
                 Whether you have a project idea, need technical consultation, or want to
@@ -257,7 +259,7 @@ const Inquire = () => {
             style={{ padding: '2rem 0' }}
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
             <div className="w-full max-w-4xl px-6">
@@ -266,7 +268,7 @@ const Inquire = () => {
                 style={{ padding: '3rem' }}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
               >
                 <motion.h3
@@ -274,7 +276,7 @@ const Inquire = () => {
                   style={{ marginBottom: '2rem', textAlign: 'center', color: themeColors.text.primary }}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: false }}
+                  viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: 0.1 }}
                 >
                   Send an Inquiry
@@ -453,7 +455,7 @@ const Inquire = () => {
             style={{ padding: '2rem 0' }}
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
             <div className="w-full max-w-4xl px-6">
@@ -462,7 +464,7 @@ const Inquire = () => {
                 style={{ padding: '3rem' }}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: false }}
+                viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.2 }}
               >
                 <motion.h3
@@ -470,7 +472,7 @@ const Inquire = () => {
                   style={{ marginBottom: '2.5rem', color: themeColors.text.primary }}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: false }}
+                  viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: 0.3 }}
                 >
                   Why Reach Out?
@@ -483,7 +485,7 @@ const Inquire = () => {
                       style={{ padding: '1.25rem', gap: '1.25rem' }}
                       initial={{ opacity: 0, x: item.direction }}
                       whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: false }}
+                      viewport={{ once: true }}
                       transition={{ duration: 0.5, delay: item.delay }}
                     >
                       <div className={`w-16 h-16 rounded-full bg-gradient-to-br ${item.gradient} flex items-center justify-center flex-shrink-0`}>

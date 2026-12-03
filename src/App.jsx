@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import Loader from './components/Loader';
 import { ThemeProvider, useTheme } from './context/ThemeContext';
 import colors from './theme/colors';
+import Lenis from 'lenis';
 
 // Lazy load pages for better code splitting and security
 const Home = lazy(() => import('./pages/Home'));
@@ -22,6 +23,17 @@ function Layout() {
   const showNavbar = validPaths.includes(location.pathname);
   const [isLoadingScreenActive, setIsLoadingScreenActive] = useState(false);
   const { isDarkMode } = useTheme();
+
+  // Smooth inertial scrolling (disabled for reduced-motion users)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const lenis = new Lenis({ duration: 1.15, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)) });
+    window.__lenis = lenis;
+    let raf;
+    const loop = (time) => { lenis.raf(time); raf = requestAnimationFrame(loop); };
+    raf = requestAnimationFrame(loop);
+    return () => { cancelAnimationFrame(raf); lenis.destroy(); window.__lenis = null; };
+  }, []);
 
   // Check if loading screen is active
   useEffect(() => {

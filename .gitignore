@@ -168,3 +168,65 @@ lighthouse-report.json
 # Example:
 # /public/uploads/
 # /src/config/local.js
+
+# =============================================================================
+# AGENT SKILLS (npx skills)
+# =============================================================================
+# Lockfile and installed skill sources (restore with `npx skills sync`)
+skills-lock.json
+.agents/
+
+# Per-agent skill install paths (symlinks / mirrors)
+/skills/
+data/skills/
+agent/skills/
+
+.adal/
+.aider-desk/
+.augment/
+.autohand/
+.bob/
+.claude/
+.codeartsdoer/
+.codebuddy/
+.codemaker/
+.codestudio/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.devin/
+.forge/
+.goose/
+.grok/
+.hermes/
+.iflow/
+.inferencesh/
+.jazz/
+.junie/
+.kimchi/
+.kiro/
+.kode/
+.lingma/
+.mcpjam/
+.minimax/
+.moxby/
+.mux/
+.neovate/
+.ona/
+.openhands/
+.pochi/
+.posit/
+.qoder/
+.qwen/
+.reasonix/
+.roo/
+.rovodev/
+.tabnine/
+.terramind/
+.tinycloud/
+.trae/
+.vibe/
+.windsurf/
+.zcode/
+.zencoder/

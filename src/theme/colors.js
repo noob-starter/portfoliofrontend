@@ -10,16 +10,16 @@ export const colors = {
   // Background Colors (Light Mode)
   background: {
     primary: '#ffffff',
-    secondary: '#a6a8a6',
-    tertiary: '#d3d4d3',
+    secondary: '#f4f3ef',
+    tertiary: '#f4f3ef',
     glass: 'rgba(255, 255, 255, 0.7)',
   },
 
   // Dark Mode Background Colors (from reference site)
   darkBackground: {
     primary: '#0a0a0a',
-    secondary: '#1a1a1a',
-    tertiary: '#2a2a2a',
+    secondary: '#141414',
+    tertiary: '#141414',
     glass: 'rgba(10, 10, 10, 0.7)',
   },
 

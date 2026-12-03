@@ -11,7 +11,7 @@ const Loader = ({ onLoadingComplete }) => {
     // Set flag to hide navbar
     sessionStorage.setItem('portfolioLoadingScreen', 'true');
 
-    const duration = 4000; // 4 seconds total
+    const duration = 1800; // ~2 seconds total with fade-out
     const interval = 50; // Update every 50ms
     const steps = duration / interval;
     const increment = 100 / steps;
@@ -26,7 +26,7 @@ const Loader = ({ onLoadingComplete }) => {
             if (onLoadingComplete) {
               onLoadingComplete();
             }
-          }, 200); // Small delay after reaching 100%
+          }, 100); // Small delay after reaching 100%
           return 100;
         }
         return next;
@@ -49,7 +49,7 @@ const Loader = ({ onLoadingComplete }) => {
         className="absolute inset-0 flex items-center justify-center"
         initial={{ opacity: 0, scale: 1 }}
         animate={{ opacity: 1, scale: 2.2 }}
-        transition={{ duration: 1 }}
+        transition={{ duration: 0.8 }}
       >
         <img
           src={loadingIcon}
